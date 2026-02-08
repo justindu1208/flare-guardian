@@ -1,0 +1,80 @@
+{
+  "scenarios": [
+    {
+      "id": "bullish",
+      "name": "Bullish Run",
+      "price": 96201,
+      "trend": {
+        "prediction": "UP",
+        "confidence": 0.75,
+        "reasoning": "Strong bullish momentum detected. RSI at 68 with increasing volume. Institutional buying pressure evident. Target: $98k resistance test."
+      },
+      "sentiment": {
+        "score": 0.72,
+        "sentiment": "BULLISH",
+        "reasoning": "Social sentiment highly positive. Whale accumulation increasing. Funding rates positive across exchanges."
+      },
+      "confidence": {
+        "score": 0.74,
+        "factors": ["Volume surge", "Breakout pattern", "Positive funding"]
+      }
+    },
+    {
+      "id": "bearish",
+      "name": "Bearish Dip",
+      "price": 85000,
+      "trend": {
+        "prediction": "DOWN",
+        "confidence": 0.65,
+        "reasoning": "Support breakdown at $88k. Increasing sell pressure with negative funding rates. Short-term bearish continuation likely."
+      },
+      "sentiment": {
+        "score": 0.35,
+        "sentiment": "BEARISH",
+        "reasoning": "Negative sentiment dominating. Liquidation cascade risk elevated. Fear index at 38."
+      },
+      "confidence": {
+        "score": 0.62,
+        "factors": ["Support failure", "Negative funding", "High liquidations"]
+      }
+    },
+    {
+      "id": "neutral",
+      "name": "Consolidation",
+      "price": 92000,
+      "trend": {
+        "prediction": "NEUTRAL",
+        "confidence": 0.50,
+        "reasoning": "Price consolidating in range $90k-$94k. Mixed signals from indicators. Awaiting breakout catalyst."
+      },
+      "sentiment": {
+        "score": 0.50,
+        "sentiment": "NEUTRAL",
+        "reasoning": "Market sentiment balanced. Neither strong conviction nor panic. Retail positioning neutral."
+      },
+      "confidence": {
+        "score": 0.48,
+        "factors": ["Range bound", "Low volatility", "Awaiting catalyst"]
+      }
+    },
+    {
+      "id": "crash",
+      "name": "Market Crash",
+      "price": 80000,
+      "trend": {
+        "prediction": "DOWN",
+        "confidence": 0.88,
+        "reasoning": "CRITICAL: Major support failure. Flash crash detected. Emergency stop-loss triggered. Recommend immediate risk-off."
+      },
+      "sentiment": {
+        "score": 0.15,
+        "sentiment": "PANIC",
+        "reasoning": "Extreme fear in market. Mass liquidations ongoing. Capitulation phase. Fear index at 12."
+      },
+      "confidence": {
+        "score": 0.85,
+        "factors": ["Flash crash", "Mass liquidation", "Support collapse"]
+      }
+    }
+  ]
+}

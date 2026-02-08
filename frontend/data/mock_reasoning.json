@@ -1,0 +1,89 @@
+{
+  "trend": {
+    "status": "standby",
+    "reasoning": "AI analysis on standby. Waiting for user trigger via Chatbox.",
+    "prediction": "NEUTRAL",
+    "confidence": 0,
+    "lastUpdated": null,
+    "model": "deepseek-chat"
+  },
+  "sentiment": {
+    "status": "standby",
+    "reasoning": "Sentiment analysis module idle. No active market data stream.",
+    "score": 0.5,
+    "sentiment": "NEUTRAL",
+    "lastUpdated": null,
+    "model": "deepseek-chat"
+  },
+  "confidence": {
+    "status": "standby",
+    "reasoning": "Confidence calculation pending manual trigger.",
+    "score": 0,
+    "factors": [],
+    "lastUpdated": null,
+    "model": "deepseek-chat"
+  },
+  "model": {
+    "status": "standby",
+    "reasoning": "DeepSeek API connection ready. Awaiting user command.",
+    "version": "deepseek-chat-v3",
+    "temperature": 0.7,
+    "lastUpdated": null
+  },
+  "cachedResponses": [
+    {
+      "priceRange": { "min": 95000, "max": 96500 },
+      "timestamp": "2024-01-15T10:00:00Z",
+      "trend": {
+        "prediction": "UP",
+        "confidence": 0.72,
+        "reasoning": "Market shows sustained buying pressure with RSI at 62. Volume profile indicates accumulation phase. Key resistance at $97k likely to be tested."
+      },
+      "sentiment": {
+        "score": 0.68,
+        "sentiment": "BULLISH",
+        "reasoning": "Social sentiment analysis reveals positive momentum. Whale wallet movements suggest institutional interest. Fear & Greed index at 65 (Greed)."
+      },
+      "confidence": {
+        "score": 0.71,
+        "factors": ["Strong volume", "Positive funding rates", "Low liquidation risk"]
+      }
+    },
+    {
+      "priceRange": { "min": 93000, "max": 95000 },
+      "timestamp": "2024-01-15T09:00:00Z",
+      "trend": {
+        "prediction": "NEUTRAL",
+        "confidence": 0.55,
+        "reasoning": "Price consolidating in range. Mixed signals from technical indicators. Awaiting breakout confirmation above $95k or breakdown below $93k."
+      },
+      "sentiment": {
+        "score": 0.52,
+        "sentiment": "NEUTRAL",
+        "reasoning": "Market sentiment balanced. Neither strong bullish nor bearish conviction detected. Retail positioning neutral."
+      },
+      "confidence": {
+        "score": 0.53,
+        "factors": ["Consolidation pattern", "Decreased volatility", "Awaiting catalyst"]
+      }
+    },
+    {
+      "priceRange": { "min": 90000, "max": 93000 },
+      "timestamp": "2024-01-15T08:00:00Z",
+      "trend": {
+        "prediction": "DOWN",
+        "confidence": 0.65,
+        "reasoning": "Breakdown below $93k support signals bearish continuation. Increasing sell pressure and negative funding rates suggest further downside."
+      },
+      "sentiment": {
+        "score": 0.35,
+        "sentiment": "BEARISH",
+        "reasoning": "Negative sentiment dominates. Liquidation cascade risk elevated. Fear & Greed index dropped to 35 (Fear)."
+      },
+      "confidence": {
+        "score": 0.62,
+        "factors": ["Support breakdown", "Negative funding", "High liquidation risk"]
+      }
+    }
+  ]
+}
